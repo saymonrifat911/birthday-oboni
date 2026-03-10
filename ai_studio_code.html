@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Surprise for You</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. CINEMATIC OPENING SCREEN -->
+    <div id="intro-screen" class="intro-overlay">
+        <div class="intro-text-container">
+            <h1 id="intro-text-1" class="fade-in-out">Something special is waiting for you...</h1>
+            <h1 id="intro-text-2" class="hidden">Tap to open your birthday surprise 🎁</h1>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT (Hidden initially) -->
+    <main id="main-content" class="hidden">
+        
+        <!-- Background Elements -->
+        <div class="stars"></div>
+        <div id="balloon-container"></div>
+        
+        <!-- Floating Music Control -->
+        <button id="music-toggle" class="floating-btn">🎵</button>
+        <!-- CHANGE MUSIC FILE HERE -->
+        <audio id="bg-music" loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- 2. HERO SECTION -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <!-- CHANGE FRIEND NAME HERE -->
+                <h1 class="glow-title">Happy Birthday Oboni 🎂</h1>
+                <p class="hero-subtitle">Today is all about you.</p>
+                
+                <!-- 3. COUNTDOWN TIMER -->
+                <div id="countdown" class="countdown-glass">
+                    <div class="time-box"><span id="days">00</span><label>Days</label></div>
+                    <div class="time-box"><span id="hours">00</span><label>Hours</label></div>
+                    <div class="time-box"><span id="mins">00</span><label>Mins</label></div>
+                    <div class="time-box"><span id="secs">00</span><label>Secs</label></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. AUTOMATIC PHOTO SLIDESHOW -->
+        <section class="slideshow-section">
+            <div class="slideshow-container">
+                <!-- ADD SLIDESHOW PHOTOS HERE -->
+                <div class="myslide fade"><img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=800" alt="Bday 1"></div>
+                <div class="myslide fade"><img src="https://images.unsplash.com/photo-1464347601390-25e2842a37f7?w=800" alt="Bday 2"></div>
+                <div class="myslide fade"><img src="https://images.unsplash.com/photo-1530103043960-ef38714abb15?w=800" alt="Bday 3"></div>
+            </div>
+        </section>
+
+        <!-- 5. INTERACTIVE MEMORY TIMELINE -->
+        <section class="timeline-section">
+            <h2 class="section-title">Our Beautiful Memories</h2>
+            <div class="timeline">
+                <!-- Memory Item 1 -->
+                <div class="timeline-item left reveal">
+                    <div class="content">
+                        <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=400" alt="Memory">
+                        <h3>The First Chapter</h3>
+                        <p>Where it all started. Every second spent with you is a treasure.</p>
+                    </div>
+                </div>
+                <!-- Memory Item 2 -->
+                <div class="timeline-item right reveal">
+                    <div class="content">
+                        <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=400" alt="Memory">
+                        <h3>Laughter & Joy</h3>
+                        <p>Remember this day? I haven't stopped smiling since.</p>
+                    </div>
+                </div>
+                <!-- Add more memory items as needed -->
+            </div>
+        </section>
+
+        <!-- 6. 3D GIFT BOX SURPRISE -->
+        <section class="gift-section">
+            <div class="gift-container">
+                <div class="gift-box" id="giftBox">
+                    <div class="gift-lid"></div>
+                    <div class="gift-body"></div>
+                </div>
+                <p class="click-hint">Click the box to open your heart's message</p>
+            </div>
+        </section>
+
+        <!-- 7. SECRET BIRTHDAY LETTER -->
+        <section class="letter-section">
+            <button id="openLetterBtn" class="letter-btn">Read Your Birthday Letter 💌</button>
+        </section>
+
+        <footer class="final-celebration">
+            <p class="glow-text">May this year bring you happiness, success and endless smiles.</p>
+            <p class="made-with">Created with ❤️ for Oboni</p>
+        </footer>
+
+    </main>
+
+    <!-- MODALS -->
+    <div id="letterModal" class="modal">
+        <div class="modal-content letter-paper">
+            <span class="close-modal">&times;</span>
+            <h2>My Dearest Oboni,</h2>
+            <!-- CHANGE THE LONG MESSAGE HERE -->
+            <p>Today is a very special day because it's the day you were born. I wanted to create something unique just for you to show how much you mean to me.</p>
+            <p>You have a heart of gold and a soul that shines brighter than any star. I hope this birthday brings you as much joy as you bring to everyone around you.</p>
+            <p>Happy Birthday, my wonderful friend!</p>
+            <p class="signature">With love, [Your Name]</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
